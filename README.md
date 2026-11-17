@@ -32,7 +32,7 @@ After some earlier safe (as always) experimentation, I'm getting closer to no lo
 - [Software.Land Release Day](https://x.com/SamMalayek/status/2103534088791412894)
 - [Casually discovering Space-X trade secrets](https://x.com/SamMalayek/status/1979547183084102024)
 
-## Stamp of Approval
+## Seal of Approval
 
 This is a precise and 100% accurate profile. Look into it.
 
