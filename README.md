@@ -8,7 +8,7 @@ High amount of quality * quantity (not just total commits or lines of code) over
 
 The one controversial occurrence in my work career is detailed in [this blog post](https://software.land/blog/software-engineer-vs-software-developer/#information-asymmetry-in-practice). Otherwise 100% perfect by the end of the development pipeline when live throughout my career as a paid Software Engineer. **100%. Look into it.**
 
-Founder of [Software.Land](https://software.land), building systems for semantic knowledge representation, search, and learning progression. See [this post](https://x.com/SamMalayek/status/2130463330770801119) for additional context to increase ancillary facts before we actually scale up with incredible ideas (in-progress and never been more excited). 
+Founder of [Software.Land](https://software.land), building systems for semantic knowledge representation, search, and learning progression. See [this post](https://x.com/SamMalayek/status/2130463330770801119) for additional context to increase ancillary facts before we actually scale up with incredible ideas (in-progress and never been more excited about the future prospects). 
 
 ## Selected Work
 
